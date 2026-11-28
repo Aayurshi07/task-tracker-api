@@ -1,0 +1,21 @@
+# Task Tracker API
+
+A small REST API to manage a list of tasks, built to practice Node.js and TypeScript.
+
+## Tech
+Node.js, TypeScript, Express
+
+## Routes
+- `GET /` checks that the server is running
+- `GET /tasks` returns all tasks
+- `POST /tasks` creates a task (send JSON like `{"title": "Learn Git"}`)
+
+## Run it
+```
+npm install
+npx tsx src/index.ts
+```
+The server runs on http://localhost:3000
+
+## Next
+Add update and delete routes, a React frontend, and CI/CD with GitHub Actions.
